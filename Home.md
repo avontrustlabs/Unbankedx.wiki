@@ -1,1 +1,1 @@
-Welcome to the tradexchain wiki!
+Jayson smart contract work https://etherscan.io/tx/0x8af4b2c6b1d848cceadc6b7b922d804938e5e7efcf5b08aaefa8c75645622887
